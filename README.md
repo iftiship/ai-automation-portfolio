@@ -14,7 +14,7 @@ Production-grade **n8n** workflows engineered with structured JSON outputs, pre-
 | 4 | **[Ask-Your-Sales-Data Agent](./ask-your-sales-data-agent/)** | n8n, DeepSeek Chat + `gpt-4o-mini` Fallback, Supabase, Slack, WhatsApp, Web Chat, SQL/PII Guardrails | **Working Demo** |
 | 5 | **[InvoiceGuard: Invoice vs PO Checker](./invoiceguard-invoice-po-checker/)** | n8n, OpenAI PDF/Vision AI, Google Drive, Airtable, Telegram HITL Approval & Audit Log | **Working Demo** |
 | 6 | **[Speed-to-Lead Agent](./speed-to-lead-agent/)** | n8n, DeepSeek Chat, Notion CRM, Gmail HTML, Telegram Alerts | **Working Demo** |
-| 7 | **[AI Invoice Scanner & Sheets Logger](./ai-invoice-scanner-sheets-logger/)** | n8n, Claude Sonnet 4.6 (PDF & Vision), Google Sheets, Slack Alerts, Form & Webhook | **Working Demo** |
+| 7 | **[AI Invoice Scanner Agent](./ai-invoice-scanner-sheets-logger/)** | n8n, Claude Sonnet 4.6 (PDF & Vision), Google Sheets, Slack Alerts, Form & Webhook | **Working Demo** |
 
 ---
 

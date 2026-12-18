@@ -1,4 +1,7 @@
-# AI Invoice Scanner & Sheets Logger
+# AI Invoice Scanner Agent
+
+## Workflow Preview
+<!-- Drop your workflow canvas screenshot here -->
 
 > **Design Principle:** Validate files before calling AI, let Claude read verbatim figures, audit all INR/GST math deterministically in code, and report every outcome honestly.
 
