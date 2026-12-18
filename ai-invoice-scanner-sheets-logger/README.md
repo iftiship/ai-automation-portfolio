@@ -1,7 +1,8 @@
 # AI Invoice Scanner Agent
 
 ## Workflow Preview
-<!-- Drop your workflow canvas screenshot here -->
+<img width="1150" height="690" alt="Screenshot 2026-12-18 191353" src="https://github.com/user-attachments/assets/a953e281-2272-42f0-a0b6-50391c13f061" />
+
 
 > **Design Principle:** Validate files before calling AI, let Claude read verbatim figures, audit all INR/GST math deterministically in code, and report every outcome honestly.
 
