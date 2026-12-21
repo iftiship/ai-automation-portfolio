@@ -18,7 +18,7 @@ Real-world AI automations that cut manual ops, catch costly mistakes, and respon
 
 ---
 
-## How These Are Built
+## Reliability & Engineering Standards
 - **Structured, Checked Outputs:** Clean JSON schemas plus code checks for GST, math, and catalog formatting.
 - **No Wasted AI Costs:** File-type, size, and duplicate checks run before calling any AI model.
 - **Backup AI & Retries:** Multi-model fallbacks across 4 workflows, plus automatic retries on the rest.
