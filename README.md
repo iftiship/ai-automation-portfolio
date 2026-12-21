@@ -18,9 +18,9 @@ Real-world AI automations that cut manual ops, catch costly mistakes, and respon
 
 ---
 
-## Reliability & Engineering Standards
-- **Structured JSON Enforcement:** Strict schema parsing and taxonomy normalization.
-- **Pre-Flight & Idempotency Gates:** MIME/size validation, duplicate checks, and SKU deduplication before incurring LLM costs.
-- **Automatic Fallback Routing:** Primary model failures route seamlessly to secondary vision/LLM providers across multi-LLM pipelines.
-- **Human-in-the-Loop (HITL):** Low-confidence items, transfers, and PO mismatches pause for 1-tap Telegram approval before catalog/PO updates.
-- **Error Monitoring & Audit Trails:** Dedicated `errorTrigger` safety nets and structured Airtable/Supabase/Sheets audit logging.
+## How These Are Built
+- **Structured, Checked Outputs:** Clean JSON schemas plus code checks for GST, math, and catalog formatting.
+- **No Wasted AI Costs:** File-type, size, and duplicate checks run before calling any AI model.
+- **Backup AI & Retries:** Multi-model fallbacks across 4 workflows, plus automatic retries on the rest.
+- **Human Approval:** Low-confidence items, transfers, and PO mismatches pause for 1-tap Telegram approval before updating live data.
+- **Error Alerts & Audit Logs:** Instant `errorTrigger` alerts (6/7 built in; configurable on the batch invoice scanner) and Airtable, Supabase, or Sheets logs.
