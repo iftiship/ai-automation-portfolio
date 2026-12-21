@@ -1,4 +1,4 @@
-# n8n AI & Retail Automation Portfolio
+# AI Automation Portfolio
 
 Built by **Iftikar Rahman** · [LinkedIn](https://linkedin.com/in/ifti-ahmed-ai)
 
