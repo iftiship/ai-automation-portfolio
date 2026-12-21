@@ -2,7 +2,7 @@
 
 Built by **Iftikar Rahman** · [LinkedIn](https://linkedin.com/in/ifti-ahmed-ai)
 
-Production-grade **n8n** workflows engineered with structured JSON outputs, pre-flight validation, automatic LLM fallback routing, human-in-the-loop (HITL) approvals, and audit logging.
+Real-world AI automations that cut manual ops, catch costly mistakes, and respond to leads and customers in seconds — built with n8n, code-checked math, human approvals, and instant error alerts.
 
 ## Flagship Automations
 
