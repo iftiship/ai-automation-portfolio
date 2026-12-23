@@ -15,13 +15,12 @@ Real-world AI automations that cut manual ops, catch costly mistakes, and respon
 | 5 | **[InvoiceGuard: Invoice vs PO Checker](./invoiceguard-invoice-po-checker/)** | n8n, OpenAI PDF/Vision AI, Google Drive, Airtable, Telegram HITL Approval & Audit Log | **Working Demo** |
 | 6 | **[Speed-to-Lead Agent](./speed-to-lead-agent/)** | n8n, DeepSeek Chat, Notion CRM, Gmail HTML, Telegram Alerts | **Working Demo** |
 | 7 | **[AI Invoice Scanner Agent](./ai-invoice-scanner-sheets-logger/)** | n8n, Claude Sonnet 4.6 (PDF & Vision), Google Sheets, Slack Alerts, Form & Webhook | **Working Demo** |
-| 8 | **[Healthcare Support RAG Agent](./healthcare-support-rag-agent/)** | n8n, Supabase `pgvector` + RLS, OpenAI Embeddings (`1536`), `gpt-4o-mini` + DeepSeek Fallback, Google Drive Auto-Sync, Telegram Alerts | **Working Demo** |
 
 ---
 
 ## Reliability & Engineering Standards
 - **Structured, Checked Outputs:** Clean JSON schemas plus code checks for GST, math, and catalog formatting.
 - **No Wasted AI Costs:** File-type, size, and duplicate checks run before calling any AI model.
-- **Backup AI & Retries:** Multi-model fallbacks across 5 workflows, plus automatic retries on the rest.
+- **Backup AI & Retries:** Multi-model fallbacks across 4 workflows, plus automatic retries on the rest.
 - **Human Approval:** Low-confidence items, transfers, and PO mismatches pause for 1-tap Telegram approval before updating live data.
-- **Error Alerts & Audit Logs:** Instant `errorTrigger` alerts (7/8 built in; configurable on the batch invoice scanner) and Airtable, Supabase, or Sheets logs.
+- **Error Alerts & Audit Logs:** Instant `errorTrigger` alerts (6/7 built in; configurable on the batch invoice scanner) and Airtable, Supabase, or Sheets logs.
